@@ -8,4 +8,5 @@ My work so far includes:
 
 * Bruce Lee Tribute Page
 * My Personal Portfolio Page itself
+* A Random Quote Machine
 * More work in progress ...
